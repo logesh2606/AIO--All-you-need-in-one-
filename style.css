@@ -1,0 +1,448 @@
+*,*::after,*::before{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Audiowide';
+    --royal-blue: #4169E1;
+      --silver: #C0C0C0;
+      --accent: #8195D1;
+      --bg-dark: #0B1739;
+      --bg:rgb(51, 51, 174);
+      box-sizing: border-box; 
+}
+body{
+  /* height: 100vh; */
+  background-color: var(--bg-dark);
+}
+/* orbitron-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/orbitron-v35-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* orbitron-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/orbitron-v35-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* frijole-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Frijole';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/frijole-v15-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* audiowide-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Audiowide';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/audiowide-v22-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* bokor-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Bokor';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/bokor-v32-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+.menu{
+    background: royalblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 10px;
+    padding-left: 10px;
+    width: 100%;
+    height: 60PX;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.lo{
+    filter: drop-shadow(0 0 5px darkblue);
+    width: 50px;
+    height: 50px;
+}
+ul,li{
+    font-size: 15px;
+    display: flex;
+    column-gap: 20px;
+    color: white;
+}
+ul,li:hover{
+    color: #c0c0c0;
+    font-size: 14px;
+}
+.aio{
+    font-family:'Bokor' ;
+    color: #c0c0c0;
+    font-size: 70px;
+    display: flex;
+    margin-left: 230px;
+    margin-top: 10px;
+}
+.bu{
+  row-gap: 10px;
+  column-gap: 20px;
+  display: flex;
+  margin-top: 16px;
+  margin-left: 20px;
+  margin-right: 20px;
+  background: var(--silver);
+  width: fill;
+  height: 435px;
+  border-radius: 10px;
+  padding: 15px;
+  flex-direction: row;
+  margin-top: 70px;
+}
+ .ss {
+      width: 500px;
+      height:410px;
+      max-width: 900px;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(10, 20, 40, 0.3);
+    }
+
+    .sl {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .s {
+      min-width: 100%;
+      position: relative;
+      height: 600px;
+    }
+
+    .s img {
+      width:500px;
+      height: 410px;
+      object-fit: cover;
+    }
+
+    .c {
+      position: absolute;
+      bottom: -70px;
+      left: 20px;
+      color: white;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-family: "Orbitron", sans-serif;
+      font-size: 30px;
+    }
+
+    /* Navigation ars */
+    .ar {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .ar svg {
+      fill: var(--silver);
+      width: 22px;
+      height: 22px;
+    }
+
+    .ar.left { left: 15px; }
+    .ar.right { right: 15px; }
+
+    /* dt (Optional) */
+    .dt {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+    }
+    .d {
+      width: 10px;
+      height: 10px;
+      background: rgba(255,255,255,0.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .d.active {
+      background: gainsboro;
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 700px) {
+      .s { height: 350px; }
+    }
+    .con p{
+      padding-top: 30px;
+      display: flex;
+      width: 700px;
+      height:fit-content;
+      font-size: 19px;
+     font-family: 'Orbitron';
+     bottom: 70px;
+     color: var(--bg-dark);
+    }
+.expl{
+  width: fill;
+  height: 1000px;
+  margin: 15px;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 10px;
+  /* background: var(--accent); */
+  padding: 10px;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.ad{
+  width: 550px;
+  height: 480px;
+}
+.ad1{
+  width: 600px;
+  height: 480px;
+}
+.ad2{
+  margin-left: 35px;
+}
+   .sls1 {
+      width: 80%;
+      height: 49%;
+      max-width: 500px;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(10, 20, 40, 0.3);
+    }
+
+    .sl1 {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .sli1 {
+      min-width: 100%;
+      position: relative;
+      height: 480px;
+    }
+
+    .sli1 img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    /* Navigation a1s */
+    .a1 {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .a1:hover {
+      background: var(--royal-blue);
+    }
+
+    .a1 svg {
+      fill: var(--silver);
+      width: 22px;
+      height: 22px;
+    }
+
+    .a1.le1 { left: 15px; }
+    .a1.ri1{ right: 15px; }
+
+    /* d1 (Optional) */
+    .d1 {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+    }
+    .dt1 {
+      width: 10px;
+      height: 10px;
+      background: rgba(255,255,255,0.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .dt1.active {
+      background: var(--royal-blue);
+      transform: scale(1.2);
+    }
+
+    @media (max-width: 700px) {
+      .sli1 { height: 350px; }
+    }
+    
+    .slideshow {
+      width: 400px;
+      max-width: 900px;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(10,20,40,0.2);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.6s cubic-bezier(.22,.9,.22,1);
+      will-change: transform;
+      width: 100%;
+    }
+
+    .slide {
+      min-width:400px;
+      user-select:none;
+      position:relative;
+      overflow:hidden;
+      width: 370px;
+      height: 400px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .slide img {
+      width:370px;
+      height:370px;
+      object-fit:cover;
+      display:block;
+      filter: contrast(1.05) saturate(1.05);
+    }
+
+    /* caption overlay */
+    .caption {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      color: white;
+      text-shadow: 0 4px 14px rgba(0,0,0,0.6);
+      background: linear-gradient(90deg, rgba(0,0,0,0.36), rgba(0,0,0,0.2));
+      padding: 12px 16px;
+      border-radius: 8px;
+      backdrop-filter: blur(4px);
+    }
+    .caption h3{
+      margin:0;
+      font-size:18px;
+      color:var(--silver);
+    }
+    .caption p{
+      margin:4px 0 0;
+      font-size:13px;
+      color:#f0f0f0;
+    }
+
+    /* arrows */
+    .arrow {
+      position:absolute;
+      top:10%;
+      transform:translateY(-50%);
+      width:44px;height:44px;border-radius:10px;
+      background:rgba(255,255,255,0.06);
+      display:flex;align-items:center;justify-content:center;
+      cursor:pointer;backdrop-filter: blur(4px);
+      border:1px solid rgba(255,255,255,0.06);
+      transition: all .18s ease;
+    }
+    .arrow:hover{ transform:translateY(-50%) scale(1.06);
+         background: rgba(255,255,255,0.08); }
+    .arrow svg{ width:20px; height:20px; fill:var(--silver); }
+
+    .arrow.left{ left:12px; }
+    .arrow.right{ right:12px; }
+
+    /* dots */
+    .dots {
+      position:absolute;
+      left:50%;
+      transform:translateX(-50%);
+      bottom:14px;
+      display:flex;
+      gap:8px;
+      z-index:6;
+    }
+    .dot{
+      width:10px;height:10px;border-radius:50%;
+      background: rgba(255,255,255,0.55);
+      border: 2px solid rgba(255,255,255,0.12);
+      cursor:pointer;
+      transition: transform .18s, background .18s;
+    }
+    .dot.active{
+      background: var(--royal-blue);
+      transform: scale(1.25);
+      box-shadow: 0 6px 18px rgba(65,105,225,0.26);
+    }
+    img{
+        border-radius: 10px;
+    }
+
+    /* small screen adjustments */
+    @media (max-width:700px){
+      .slide{ height: 360px; }
+      .caption h3{ font-size:15px; }
+    }
+    .ad4,.ad5{
+      width: 400px;
+      height: 400px;
+    }
+    .fea{
+      margin: 10px;
+      /* background-color:skyblue; */
+      display: flex;
+      gap: 10px;
+      border-radius: 10px
+    }
+    #co{
+      /* background-color: #8195D1; */
+      color: #C0C0C0;
+    }
+    .ic{
+      width: 50px;
+      height: 40px;
+      filter: brightness(100%);
+    }
+    .nu{
+      font-size: 20px;
+    }
